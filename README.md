@@ -357,7 +357,7 @@ pkill -f "http-server"
 3. Ensure database exists: `ls -la standards.db`
 4. Test basic functionality: `npm test`
 
-##� License
+## License
 
 MIT License - see LICENSE file for details.
 
